@@ -1,7 +1,7 @@
 +++ 
 date = "2025-10-13T08:00:00+02:00" 
 title = "The Myth of Digital Sovereignty" 
-tags = ["EU","digital sovereignty","AWS","Google","Cloud","azure","cloud act","aws nitro","gaia","OVH","Rhea-1"] 
+tags = ["EU","digital sovereignty","AWS","Google","Cloud","azure","cloud act","aws nitro","gaia","OVH","Rhea-1","USA"] 
 description = "The situation of the digital sovereignty in the European Union, it's reasons and the path forward." 
 layout = "blog" 
 draft = false 
